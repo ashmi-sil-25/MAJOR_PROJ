@@ -1,0 +1,6 @@
+{
+  "pages": [
+    {"page_num": 1, "text": "Python is a popular programming language created by Guido van Rossum."},
+    {"page_num": 2, "text": "It is widely used for machine learning, data analysis, and web development."}
+  ]
+}
